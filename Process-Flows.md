@@ -1,4 +1,4 @@
-# Registered Apprenticeship Processes
+## Registered Apprenticeship Processes
 ### Build an Apprenticeship Program 
 1. Select an apprenticeable occupation (Step #1)
    * When developing an apprenticeship program with an employer, selecting the right occupation(s) for the program is crucial. 
